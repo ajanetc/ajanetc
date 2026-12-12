@@ -1,4 +1,9 @@
-## Hi there 👋
+
+<p align="center">
+  <img src="./assets/banners/header.png"
+       width="100%"
+       alt="Janet Anguiano — Portfolio">
+</p>
 
 <!--
 **ajanetc/ajanetc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
