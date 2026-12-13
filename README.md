@@ -1,21 +1,135 @@
+<!-- ==================================== -->
+
+<!-- PORTFOLIO HEADER                     -->
+
+<!-- ==================================== -->
 
 <p align="center">
   <img src="./assets/banners/header.png"
-       width="100%"
-       alt="Janet Anguiano — Portfolio">
+       alt="Janet Anguiano — Portfolio"
+       width="100%">
 </p>
 
+## About
+
+My background spans financial operations, biochemistry,
+and math. My interests lie at the intersection
+of financial systems, data, automation, and quantitative
+research.
+
+I am developing portfolio projects that apply domain knowledge, data analysis, and auditable controls to complex operational processes.
+
+My broader interests include applied statistics,
+machine learning, and computational biology.
+
+<p align="center">
+  <img src="./assets/dividers/rose-divider.png"
+       width="100%" alt="">
+</p>
+
+<!-- ==================================== -->
+
+<!-- SELECTED PROJECTS                    -->
+
+<!-- ==================================== -->
+
+## Selected Projects
+
+### 01 / Contract-to-Billing Validation System
+
+A portfolio prototype designed to validate billing
+configurations against contractual terms, including
+amendments, renewals, and effective-dated changes.
+
+The system combines:
+
+- Contract term extraction
+- Contract Change Timeline
+- Billing discrepancy detection
+- Human-review workflows for ambiguous evidence
+
+**Technologies**
+
+![Python](https://img.shields.io/badge/Python-382A35?style=flat-square&logo=python&logoColor=F9DFEA)![Pydantic](https://img.shields.io/badge/Pydantic-382A35?style=flat-square&logo=pydantic&logoColor=F9DFEA)![PyMuPDF](https://img.shields.io/badge/PyMuPDF-382A35?style=flat-square)![Streamlit](https://img.shields.io/badge/Streamlit-382A35?style=flat-square&logo=streamlit&logoColor=F9DFEA)![pytest](https://img.shields.io/badge/pytest-382A35?style=flat-square&logo=pytest&logoColor=F9DFEA)
+
+**Status:** In development
+
+<!-- Add repository link when publicly available. -->
+
+---
+
+### 02 / Accounts Receivable Automation Toolkit
+
+A Python-based toolkit for automating accounts
+receivable aging, overdue account classification,
+payment reconciliation, and Excel reporting.
+
+**Technologies**
+
+![Python](https://img.shields.io/badge/Python-382A35?style=flat-square&logo=python&logoColor=F9DFEA)![pandas](https://img.shields.io/badge/pandas-382A35?style=flat-square&logo=pandas&logoColor=F9DFEA)![openpyxl](https://img.shields.io/badge/openpyxl-382A35?style=flat-square)
+
+[View repository](https://github.com/ajanetc/ar-automation-toolkit)
+
+<p align="center">
+  <img src="./assets/dividers/rose-divider.png"
+       width="100%" alt="">
+</p>
+
+<!-- ==================================== -->
+
+<!-- TOOLS & TECHNOLOGIES                 -->
+
+<!-- ==================================== -->
+
+## Tools & Technologies
+
+**Financial systems — professional experience**
+
+![Salesforce Billing](<https://img.shields.io/badge/Salesforce%20Billing-795468?style=flat-square&logo=salesforce&logoColor=F9DFEA>) ![NetSuite](https://img.shields.io/badge/NetSuite-795468?style=flat-square) ![Avalara](https://img.shields.io/badge/Avalara-795468?style=flat-square) ![SAP Concur](<https://img.shields.io/badge/SAP%20Concur-795468?style=flat-square&logo=sap&logoColor=F9DFEA>) ![SAP Ariba](<https://img.shields.io/badge/SAP%20Ariba-795468?style=flat-square&logo=sap&logoColor=F9DFEA>)
+
+**Programming & data** 
+
+![Python](https://img.shields.io/badge/Python-795468?style=flat-square&logo=python&logoColor=F9DFEA) ![SQL](https://img.shields.io/badge/SQL-795468?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-795468?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-795468?style=flat-square&logo=pandas&logoColor=F9DFEA)
+
+**Portfolio development**
+
+![Git](https://img.shields.io/badge/Git-795468?style=flat-square&logo=git&logoColor=F9DFEA) ![GitHub](https://img.shields.io/badge/GitHub-795468?style=flat-square&logo=github&logoColor=F9DFEA) ![VS Code](<https://img.shields.io/badge/VS%20Code-795468?style=flat-square>) ![Streamlit](https://img.shields.io/badge/Streamlit-795468?style=flat-square&logo=streamlit&logoColor=F9DFEA) ![pytest](https://img.shields.io/badge/pytest-795468?style=flat-square&logo=pytest&logoColor=F9DFEA)
+
+<p align="center">
+  <img src="./assets/dividers/rose-divider.png"
+       width="100%" alt="">
+</p>
+
+<!-- ==================================== -->
+
+<!-- RESEARCH INTERESTS                   -->
+
+<!-- ==================================== -->
+
+## Research Interests
+
+- Financial systems and computational economics
+- Applied statistics and machine learning
+- Computational biology and biochemistry
+- Biomedical data and epidemiology
+- Quantitative social science
+
+<!-- ==================================== -->
+
+<!-- CONTACT                              -->
+
+<!-- ==================================== -->
+
+## Connect
+
 <!--
-**ajanetc/ajanetc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Add your actual LinkedIn URL before enabling this badge.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-795468?style=flat-square&logo=linkedin&logoColor=F9DFEA)](YOUR_LINKEDIN_URL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+
+<p align="center">
+  <img src="./assets/banners/footer.png"
+       width="100%" alt="">
+</p>
