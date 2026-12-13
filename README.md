@@ -39,7 +39,7 @@ machine learning, and computational biology.
 
 A portfolio prototype designed to validate billing
 configurations against contractual terms, including
-amendments, renewals, and effective-dated changes.
+amendments, renewals, and contract changes
 
 The system combines:
 
