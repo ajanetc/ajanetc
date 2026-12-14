@@ -65,6 +65,11 @@ The system combines:
 
 ### 02 / Accounts Receivable Automation Toolkit
 
+<p align="center">
+  <img src="./assets/dividers/ARAutomationToolkit.png"
+       width="100%" alt="">
+</p>
+
 A Python-based toolkit for automating accounts
 receivable aging, overdue account classification,
 payment reconciliation, and Excel reporting.
