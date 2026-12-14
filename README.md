@@ -23,7 +23,7 @@ My broader interests include applied statistics,
 machine learning, and computational biology.
 
 <p align="center">
-  <img src="./assets/dividers/rose-divider.png"
+  <img src="./assets/dividers/rose-divider-2.png"
        width="100%" alt="">
 </p>
 
