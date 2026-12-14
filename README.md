@@ -52,7 +52,7 @@ The system combines:
 
 ![Python](https://img.shields.io/badge/Python-382A35?style=flat-square&logo=python&logoColor=F9DFEA)![Pydantic](https://img.shields.io/badge/Pydantic-382A35?style=flat-square&logo=pydantic&logoColor=F9DFEA)![PyMuPDF](https://img.shields.io/badge/PyMuPDF-382A35?style=flat-square)![Streamlit](https://img.shields.io/badge/Streamlit-382A35?style=flat-square&logo=streamlit&logoColor=F9DFEA)![pytest](https://img.shields.io/badge/pytest-382A35?style=flat-square&logo=pytest&logoColor=F9DFEA)
 
-**Status:** In development
+[View Repository](https://github.com/ajanetc/contract-to-billing-validation-system)
 
 <!-- Add repository link when publicly available. -->
 
