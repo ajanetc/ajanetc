@@ -37,6 +37,11 @@ machine learning, and computational biology.
 
 ### 01 / Contract-to-Billing Validation System
 
+<p align="center">
+  <img src="./assets/dividers/contractBillingValidationSystem.png"
+       width="100%" alt="">
+</p>
+
 A portfolio prototype designed to validate billing
 configurations against contractual terms, including
 amendments, renewals, and contract changes.
