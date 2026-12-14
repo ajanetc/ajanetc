@@ -81,7 +81,7 @@ payment reconciliation, and Excel reporting.
 [View repository](https://github.com/ajanetc/ar-automation-toolkit)
 
 <p align="center">
-  <img src="./assets/dividers/rose-divider.png"
+  <img src="./assets/dividers/rose-divider-2.png"
        width="100%" alt="">
 </p>
 
@@ -106,7 +106,7 @@ payment reconciliation, and Excel reporting.
 ![Git](https://img.shields.io/badge/Git-795468?style=flat-square&logo=git&logoColor=F9DFEA) ![GitHub](https://img.shields.io/badge/GitHub-795468?style=flat-square&logo=github&logoColor=F9DFEA) ![VS Code](<https://img.shields.io/badge/VS%20Code-795468?style=flat-square>) ![Streamlit](https://img.shields.io/badge/Streamlit-795468?style=flat-square&logo=streamlit&logoColor=F9DFEA) ![pytest](https://img.shields.io/badge/pytest-795468?style=flat-square&logo=pytest&logoColor=F9DFEA)
 
 <p align="center">
-  <img src="./assets/dividers/rose-divider.png"
+  <img src="./assets/dividers/rose-divider-2.png"
        width="100%" alt="">
 </p>
 
