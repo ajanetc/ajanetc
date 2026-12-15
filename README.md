@@ -116,9 +116,7 @@ payment reconciliation, and Excel reporting.
 
 - Financial systems and computational economics
 - Applied statistics and machine learning
-- Computational biology and biochemistry
-- Biomedical data and epidemiology
-- Quantitative social science
+- Computational biology and biomedical data
 
 <!-- ==================================== -->
 
