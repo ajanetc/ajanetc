@@ -12,15 +12,11 @@
 
 ## About
 
-My background spans financial operations, biochemistry,
-and math. My interests lie at the intersection
-of financial systems, data, automation, and quantitative
-research.
+My work in financial operations and systems spans SaaS billing, accounts receivable, enterprise software migrations, and process automation.
 
-I am developing portfolio projects that apply domain knowledge, data analysis, and auditable controls to complex operational processes.
+Using Python and SQL, I build tools for financial reconciliation, contract validation, and operational analysis, with an emphasis on traceability, exception handling, and data quality.
 
-My broader interests include applied statistics,
-machine learning, and computational biology.
+I hold a B.S. in Biochemistry from UC Riverside, with additional coursework in mathematics and statistics. My broader interests include applied machine learning and computational biology.
 
 <p align="center">
   <img src="./assets/dividers/rose-divider-2.png"
@@ -97,7 +93,7 @@ payment reconciliation, and Excel reporting.
 
 ![Salesforce Billing](<https://img.shields.io/badge/Salesforce%20Billing-795468?style=flat-square&logo=salesforce&logoColor=F9DFEA>) ![NetSuite](https://img.shields.io/badge/NetSuite-795468?style=flat-square) ![Avalara](https://img.shields.io/badge/Avalara-795468?style=flat-square) ![SAP Concur](<https://img.shields.io/badge/SAP%20Concur-795468?style=flat-square&logo=sap&logoColor=F9DFEA>) ![SAP Ariba](<https://img.shields.io/badge/SAP%20Ariba-795468?style=flat-square&logo=sap&logoColor=F9DFEA>)
 
-**Programming & data** 
+**Programming & data**
 
 ![Python](https://img.shields.io/badge/Python-795468?style=flat-square&logo=python&logoColor=F9DFEA) ![SQL](https://img.shields.io/badge/SQL-795468?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-795468?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-795468?style=flat-square&logo=pandas&logoColor=F9DFEA)
 
